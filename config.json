@@ -1,0 +1,14 @@
+{
+  "tracking": {
+    "script": "https://ih.ultravo.online/track.js?rtkcmpid=697a6aac16dbb18e96a3e4a3"
+  },
+  "vsl": {
+    "clickUrl": "https://ih.ultravo.online/click",
+    "playerId": "vid-68d71e71096c154d171f521e",
+    "playerScript": "https://scripts.converteai.net/0c720c90-e7e2-43bb-bf68-a9f95307d607/players/68d71e71096c154d171f521e/v4/player.js",
+    "smartPlayerScript": "https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js"
+  },
+  "cta": {
+    "delay": 1671000
+  }
+}
